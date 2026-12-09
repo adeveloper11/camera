@@ -1,0 +1,9 @@
+<resources>
+    <color name="accent">#1E88E5</color>
+    <color name="ok">#2E7D32</color>
+    <color name="warn">#E65100</color>
+    <color name="error">#C62828</color>
+    <color name="muted">#757575</color>
+    <color name="chip">#331E88E5</color>
+    <color name="ic_bg">#1E88E5</color>
+</resources>

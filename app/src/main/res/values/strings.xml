@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Media Compressor</string>
+    <string name="pick_gallery">Gallery</string>
+    <string name="pick_files">Browse files</string>
+    <string name="video_settings">Video settings</string>
+    <string name="use_hevc">Use H.265 / HEVC (smaller files)</string>
+    <string name="hevc_unavailable">H.265 not supported on this device – using H.264</string>
+    <string name="image_note">Images → WebP, quality 90, transparency and EXIF kept.</string>
+    <string name="empty">Pick images and videos (multi-select), or share them here from your Gallery.</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="compress_n">Compress %1$d</string>
+    <string name="summary_hint">Originals are kept. Results go to Pictures/%1$s and Movies/%1$s.</string>
+    <string name="summary_done">%1$d saved · %2$s → %3$s (−%4$d%%) · in Pictures/%5$s and Movies/%5$s</string>
+    <string name="camera_app_name">MC Camera</string>
+    <string name="open_camera">Camera</string>
+    <string name="camera_settings">Camera settings</string>
+    <string name="camera_permission_needed">Camera permission is needed to take photos and videos.</string>
+    <string name="fps60_unsupported">60 fps isn\'t available with these settings on this phone – recording at 30 fps.</string>
+    <string name="no_extensions">This phone doesn\'t offer HDR / Night modes to other apps.</string>
+</resources>
